@@ -1,6 +1,6 @@
 # eks-cis-node-baseline
 
-InSpec profile to validate the secure configuration of AWS EKS nodes, against [CIS](https://www.cisecurity.org/cis-benchmarks/)'s CIS Amazon Elastic Kubernetes Service (EKS) Benchmark version 1.0.1.
+InSpec profile with tests mapped to the [CIS Amazon Elastic Kubernetes Service (EKS) Benchmark v1.0.1](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 The baseline includes tests that must be executed against the Kubernetes API and tests that must be executed against the underlying nodes over SSH. This profile handles only the node tests, and is intended to be run alongside the [EKS CIS Cluster Baseline profile](https://github.com/mitre/eks-cis-cluster-baseline).
 
